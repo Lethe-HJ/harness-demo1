@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm test:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npm ls:*)",
+      "Bash(cd D:/workspace/hello- react)",
+      "Bash(cd /d/workspace/hello- react)",
+      "Bash(npm run:*)"
+    ]
+  },
+  "enabledPlugins": {
+    "text-visualizations@text-visualizations-marketplace": true
+  }
+}
